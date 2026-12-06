@@ -2,17 +2,8 @@
 
 Android APK starter built with Vite, Three.js and Capacitor.
 
-## Build
+GitHub Actions builds a debug APK on pushes to main. Download the `Lens-debug-apk` artifact from the successful run.
 
-GitHub Actions runs on pushes to `main` and can also be started manually from Actions. The `Lens-debug-apk` artifact contains the debug APK.
+Prototype features: 3D concept viewport, simplified beam example calculation, media selection and camera preview, project breakdown checklist, structural reference cards, and PDF summary export.
 
-## Current prototype scope
-
-- Interactive 3D concept viewport and preset structure illustrations
-- Simplified simply-supported beam example calculation
-- Field media selection and camera preview
-- Structural breakdown checklist from a project name
-- Reference structural case cards
-- PDF calculation summary export
-
-This prototype is not a general-purpose finite-element solver, does not automatically infer engineering geometry from media, and is not suitable for construction or safety decisions without validation by a qualified structural engineer.
+This is not a general-purpose finite-element solver or certified engineering assessment. Verify all real project calculations with a qualified structural engineer.
